@@ -1,5 +1,3 @@
-Welcome to the BP_FE wiki!
-
 ### Welcome to the BP_FE Wiki!
 
 In this wiki, we will be discussing the project, its components, work flow, and content of the IE Bank Corp App - Software Requirements Specification Document.
