@@ -35,12 +35,30 @@ In this wiki we will be discussing the project, its components, work flow, and c
     		Communication: Operations are conducted through GitHub’s online interface and Git instructions.
 
 	Development Tools Implemented
+        See Frameworks Implemented. 
 	Security Requirements
 		Risks
+                This app is relatively insecure because you can access it immediately as an admin; it is possible for anyone with access to the website to delete and edit accounts because there is no scale of privileges. In a real scenario, there would have to be a login page specific to admins that can manage account characteristics. 
 		Regulations
+                There are no policies and regulations that the app is meant to comply with based on the manual given to us by the IT director. 
+
 ## 3. General System Description
 	### System Architecture Design
+            -The user accesses the banking system via a browser. 
+            -Then, browser accesses the MainPage Vue app.
+            -Via the RESTful API, the Backend Flask app is accessed.
+            -The Backend app has access to the Azure Cloud, the PostgreSQL Database, and Github.
+            -Azure Cloud services access Azure storage and the resources. 
+            -Github accesses GitHub Actions to deploy the local files into the environment via initialization of the infrastructure (BP-INFRA), then the backend (BP-BE), and finally the frontend (BP-FE). 
+
+
+
 ### 	Release Strategy & Environments Design
+        The software will adhere to a Continuous Integration/Continuous Deployment (CI/CD) workflow, enabled by GitHub Actions. This guarantees automatic testing and deployment of any modifications made to the repository to the Azure cloud platform.
+1) Development Stage: Developers collaborate on feature branches, initiating pull requests  upon completion of a feature.
+2) Code Assessment: Pull requests undergo review prior to merging. A series of automated tests, comprising unit tests, are executed to verify the quality of the code.
+3) Integration and Deployment: After receiving approval, the alterations are integrated into the primary branch, activating an automated deployment process to the Azure cloud platform.
+
 ## 4. Requirements
 	### Functional
 ### 	Interface
