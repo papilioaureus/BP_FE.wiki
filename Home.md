@@ -121,11 +121,11 @@ Accessing the skull
 
 3. **`account_balance`**: 
    - **Type:** `float`
-   - **Description:** Denotes the amount of money present in the account.
+   - **Description:** Denotes the amount of money present in the account. Default set to 0. 
 
 4. **`account_currency`**: 
    - **Type:** `varchar`
-   - **Description:** Specifies the type of currency used for the account, such as USD, EUR, GBP, etc.
+   - **Description:** Specifies the type of currency used for the account, such as USD or EUR (for now). 
 
 5. **`account_country`**: 
    - **Type:** `varchar`
