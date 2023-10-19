@@ -75,7 +75,7 @@ Functional
   - **Home Page Display, routes to the skull and accounts page**
   - **Add a country to an account**
 
-- Interface
+Interface (Non-functional)
   - **Web UI for users to interact (albeit primitively) with the application**
   - **Database interface supports PostgreSQL to create, read update, and delete accounts.**
   - **Developers interact with GitHub's interface in order to download, deploy, and upload files from various repositories. GitHub actions are responsible for deploying workflows found in .yml files.**
