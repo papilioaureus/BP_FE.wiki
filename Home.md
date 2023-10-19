@@ -69,20 +69,20 @@ The software follows a CI/CD workflow, facilitated by GitHub Actions, ensuring a
 
 
 ### Requirements
-- Functional
-- **View Accounts**
-- **Delete Accounts**
-- **Home Page Display, routes to the skull and accounts page**
-- **Add a country to an account**
+Functional
+  - **View Accounts**
+  - **Delete Accounts**
+  - **Home Page Display, routes to the skull and accounts page**
+  - **Add a country to an account**
 
 - Interface
-- **Web UI for users to interact (albeit primitively) with the application**
-- **Database interface supports PostgreSQL to create, read update, and delete accounts.**
-- **Developers interact with GitHub's interface in order to download, deploy, and upload files from various repositories. GitHub actions are responsible for deploying workflows found in .yml files.**
-- **Azure services allow a developer to upload their file systems to a resource group and use them on the web.**
-- System Maintenance and Support
-- **Updates, including feature enhancement and security patches.**
-- **Documentation allows for a reader to gain insight on the workings of the software.**
+  - **Web UI for users to interact (albeit primitively) with the application**
+  - **Database interface supports PostgreSQL to create, read update, and delete accounts.**
+  - **Developers interact with GitHub's interface in order to download, deploy, and upload files from various repositories. GitHub actions are responsible for deploying workflows found in .yml files.**
+  - **Azure services allow a developer to upload their file systems to a resource group and use them on the web.**
+  - System Maintenance and Support
+  - **Updates, including feature enhancement and security patches.**
+  - **Documentation allows for a reader to gain insight on the workings of the software.**
 
 ### Software Modeling
 
