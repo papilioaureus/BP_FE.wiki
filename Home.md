@@ -133,7 +133,7 @@ Accessing the skull
 
 6. **`account_status`**: 
    - **Type:** `varchar`
-   - **Description:** Signifies the current status of the account, such as "active", "inactive", "suspended", etc.
+   - **Description:** Signifies the current status of the account, such as "active", "inactive", etc.
 **
 - Database Model
 ### Database Model
