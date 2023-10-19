@@ -88,18 +88,21 @@ Interface (Non-functional)
 
 #### Flow of Events
 Accessing bank's home page
+
 - **User opens their browser and types in URL.**
 - **The frontend which the user interacts with requests account data from the app's backend.**
 - **The backend, which is connected to the database, reads information. The database returns information read.**
 - **The backend sends information about accounts to the respective /accounts route.**
 
 Adding a new account
+
 - **The user adds a new account through pressing the 'Add New Account' button and fills in the required fields.**
 - **Frontend sends the data to the backend, which is connected to the database. The database logs the information and verifies that the account has been added.**
 - **The backend confirms that the account has been added to the frontend.**
 - **The page reloads with the updated accounts, displaying a message which reads "Account created successfully!**
 
 Accessing the skull
+
 - **The user clicks on the 'Skull' button.**
 - **The user is sent to the 'Skull' page and reads its conents.**
 
